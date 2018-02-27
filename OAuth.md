@@ -9,3 +9,6 @@
 1. Paste token to OAuth field in Settings
 
 # How can I remove authorization?
+1. Go to your Twitch Connections setting page. https://www.twitch.tv/settings/connections
+1. Find 'Twitch Chat OAuth Token Generator' in Other connections
+1. Click 'Disconnect'
